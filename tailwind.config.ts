@@ -11,7 +11,12 @@ const config: Config = {
       colors: {
         background: "var(--background)",
         foreground: "var(--foreground)",
+        accent: "#1FB4B4",
       },
+      letterSpacing: {
+        'lux-wide': '0.15em',
+        'lux-wider': '0.3em',
+      }
     },
   },
   plugins: [],
